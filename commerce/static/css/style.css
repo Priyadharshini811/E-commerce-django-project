@@ -1,0 +1,46 @@
+.carousel-item {
+    height: 80vh;          /* carousel height */
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* fill the area fully */
+    object-position: center;
+}
+
+.category-img {
+    height: 180px;          /* image height control */
+    width: 100%;
+    object-fit: cover;     /* image card full-ah fill aagum */
+}
+
+.card {
+    height: 100%;
+}
+
+.product-img {
+    height: 220px;          /* SAME height for all images */
+    width: 100%;
+    object-fit: cover;     /* Crop image, no stretch */
+}
+
+.col-lg-3 {
+    margin-bottom: 20px;
+}
+
+
+.old_price {
+    font-weight: bold;
+    color: red;
+}
+
+.new_price {
+    font-weight: bold;
+    background-color: green;
+    color: white;
+    padding: 2px;
+    border-radius: 5px;
+}
+
+
